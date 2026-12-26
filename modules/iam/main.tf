@@ -269,8 +269,7 @@ resource "aws_iam_policy" "account" {
         Sid      = "AllowAccountActions"
         Effect   = "Allow"
         Action   = ["account:*"]
-        # terraform:S6304 waive accepted 2026-12-27: account-level actions do not support resource-level constraints; intentional account full-access policy.
-        Resource = "*" # NOSONAR
+        Resource = "*" # NOSONAR terraform:S6304 waive accepted 2026-12-27: account-level actions do not support resource-level constraints; intentional account full-access policy.
       },
       {
         Sid      = "AllowActivateActions"
